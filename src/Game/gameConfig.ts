@@ -36,7 +36,7 @@ export const LEVELS: LevelConfig[] = [
     {
         id: 3,
         name: 'City Streets',
-        description: 'Multiplication outside of 12 by 12.',
+        description: '2 or 1 digit by 1 digit division',
         theme: 'street',
         questionCount: 15,
     },
@@ -44,7 +44,7 @@ export const LEVELS: LevelConfig[] = [
     {
         id: 4,
         name: 'Nascar Runway',
-        description: '2 or 1 digit by 1 digit division',
+        description: 'Multiplication outside of 12 by 12.',
         theme: 'raceTrack',
         questionCount: 15,
     },
